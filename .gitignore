@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cache/Build
+build/
+dist/
+
+# OS
+.DS_Store
+
+# Plots/Artifacts
+Figures/
+outputs/
